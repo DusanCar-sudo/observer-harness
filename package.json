@@ -1,0 +1,13 @@
+{
+  "name": "observer-harness",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal terminal harness to speak directly with Observer and visualize workspace events via /graph.",
+  "bin": {
+    "observer": "./bin/observer.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
