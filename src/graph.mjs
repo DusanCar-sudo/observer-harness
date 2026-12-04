@@ -334,8 +334,9 @@ export function renderGraph(arg, telemetry, termWidth = process.stdout.columns |
   if (sub === 'panes' || sub === 'agents') return renderPanesDetail(telemetry, w);
   if (sub === 'tokens' || sub === 'models') return renderTokensGraph(telemetry, w);
   if (sub === 'errors' || sub === 'err') return renderErrorsGraph(telemetry, w);
-  if (sub === 'html' || sub === 'web') {
-    const file = writeHtmlGraph(telemetry);
+  if (sub.startsWith('html') || sub.startsWith('web')) {
+    const rest = sub.replace(/^(html|web)\s*/, '').trim();
+    const file = writeHtmlGraph(telemetry, rest || '/tmp/observer-events-graph.html');
     return `${renderOverview(telemetry, w)}\n\n${PALETTE.emerald('✓')} Wrote interactive HTML graph: ${PALETTE.cyan(`file://${file}`)}`;
   }
   return renderOverview(telemetry, w);

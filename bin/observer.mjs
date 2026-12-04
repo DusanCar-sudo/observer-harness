@@ -69,7 +69,7 @@ function printHelp() {
     `  ${PALETTE.cyan('/graph panes')}       Pane state matrix & saved buffer sizes`,
     `  ${PALETTE.cyan('/graph tokens')}      Model turns & token distribution`,
     `  ${PALETTE.cyan('/graph errors')}      HTTP error breakdown`,
-    `  ${PALETTE.cyan('/graph html')}        Export interactive HTML/SVG dashboard to /tmp`,
+    `  ${PALETTE.cyan('/graph html [path]')}  Export interactive HTML/SVG dashboard (default /tmp)`,
     `  ${PALETTE.cyan('/tail [n]')}          Show last N observer.log entries (default 12)`,
     `  ${PALETTE.cyan('/panes')}             Show saved/live pane snapshots`,
     `  ${PALETTE.cyan('/model [provider]')}  Show or switch model (${PRESETS.map((p) => p.id).join(', ')})`,
